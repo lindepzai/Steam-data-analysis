@@ -1,0 +1,8 @@
+TÀI LIỆU THAM KHẢO
+Dataset Steam Games (artermiloff)
+🔗 https://www.kaggle.com/datasets/artermiloff/steam-games-dataset
+Dataset Steam Games (fronkongames)
+🔗 https://www.kaggle.com/datasets/fronkongames/steam-games-dataset
+Kaggle Notebook EDA Steam Gaming
+🔗 https://www.kaggle.com/code/muhammadnoumanzia/steam-gaming-eda/notebook
+
